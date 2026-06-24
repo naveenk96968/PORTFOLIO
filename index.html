@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Naveen Kumar - Full Stack Developer, Python Developer, and AI Enthusiast Portfolio"
+    />
+    <meta
+      name="keywords"
+      content="Naveen Kumar, Full Stack Developer, Python Developer, AI Enthusiast, Portfolio"
+    />
+    <meta name="author" content="Naveen Kumar" />
+    <title>Naveen Kumar | Premium Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="loader-ring"></div>
+      <p>Loading Portfolio...</p>
+    </div>
+
+    <div class="page-shell">
+      <header class="header" id="header">
+        <nav class="nav container">
+          <a href="#home" class="logo">Naveen<span>.</span></a>
+          <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+          </button>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#achievements" class="nav-link">Achievements</a></li>
+            <li><a href="#certifications" class="nav-link">Certifications</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero section" id="home">
+          <div class="section-bg" aria-hidden="true">
+            <span class="blob blob-1"></span>
+            <span class="blob blob-2"></span>
+            <span class="blob blob-3"></span>
+            <div class="section-particles"></div>
+          </div>
+          <div class="container hero-grid">
+            <div class="hero-content reveal" id="heroContent">
+              <p class="eyebrow">Welcome to my portfolio</p>
+              <h1 class="hero-title">Naveen Kumar</h1>
+              <h2>
+                I am <span class="typing-text" id="typingText"></span>
+              </h2>
+              <p class="hero-tagline">
+                Crafting scalable full stack applications with clean architecture,
+                elegant UI, and AI-driven innovation.
+              </p>
+              <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="assets/resume/resume.pdf" class="btn btn-secondary" download
+                  >Download Resume</a
+                >
+              </div>
+              <div class="socials">
+                <a href="https://github.com/naveenk96968" target="_blank" rel="noopener" aria-label="GitHub"
+                  ><i class="fab fa-github"></i
+                ></a>
+                <a href="https://www.linkedin.com/in/naveenk2005" target="_blank" rel="noopener" aria-label="LinkedIn"
+                  ><i class="fab fa-linkedin-in"></i
+                ></a>
+                <a href="mailto:naveen1012ns@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+              </div>
+            </div>
+            <div class="hero-showcase reveal glass" id="heroShowcase" aria-hidden="true">
+              <span class="orbit orbit-1"></span>
+              <span class="orbit orbit-2"></span>
+              <span class="orbit orbit-3"></span>
+              <div class="glow-core"></div>
+              <div class="floating-tag tag-a">Python</div>
+              <div class="floating-tag tag-b">AI</div>
+              <div class="floating-tag tag-c">Full Stack</div>
+              <div class="hero-particles" id="heroParticles"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="about section" id="about">
+          <div class="section-bg" aria-hidden="true">
+            <span class="blob blob-1"></span>
+            <span class="blob blob-2"></span>
+            <span class="blob blob-3"></span>
+            <div class="section-particles"></div>
+          </div>
+          <div class="container">
+            <div class="section-head reveal">
+              <p class="eyebrow">About Me</p>
+              <h3>Professional Summary & Career Objective</h3>
+            </div>
+            <div class="about-grid">
+              <article class="glass reveal reveal-left">
+                <p>
+                  I am a results-focused Full Stack Developer and Python specialist
+                  who enjoys solving real-world problems through efficient web
+                  applications and intelligent systems.
+                </p>
+                <p>
+                  My objective is to contribute to high-impact engineering teams,
+                  build user-centric products, and continuously innovate in the AI
+                  domain with robust and scalable software.
+                </p>
+              </article>
+              <div class="stats-grid">
+                <article class="stat-card glass reveal">
+                  <h4 data-counter="25">0</h4>
+                  <p>Projects Completed</p>
+                </article>
+                <article class="stat-card glass reveal">
+                  <h4 data-counter="16">0</h4>
+                  <p>Technologies Known</p>
+                </article>
+                <article class="stat-card glass reveal">
+                  <h4 data-counter="9">0</h4>
+                  <p>Certifications</p>
+                </article>
+                <article class="stat-card glass reveal">
+                  <h4 data-counter="6">0</h4>
+                  <p>Academic Achievements</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="skills section" id="skills">
+          <div class="section-bg" aria-hidden="true">
+            <span class="blob blob-1"></span>
+            <span class="blob blob-2"></span>
+            <span class="blob blob-3"></span>
+            <div class="section-particles"></div>
+          </div>
+          <div class="container">
+            <div class="section-head reveal">
+              <p class="eyebrow">Skills</p>
+              <h3>Technical Expertise</h3>
+            </div>
+            <div class="skills-grid">
+              <article class="glass skill-card reveal reveal-scale">
+                <h4>Frontend Development</h4>
+                <ul>
+                  <li><span>HTML5</span><div class="progress"><i data-progress="95%"></i></div></li>
+                  <li><span>CSS3</span><div class="progress"><i data-progress="92%"></i></div></li>
+                  <li><span>JavaScript</span><div class="progress"><i data-progress="90%"></i></div></li>
+                  <li><span>React.js</span><div class="progress"><i data-progress="87%"></i></div></li>
+                  <li><span>Bootstrap</span><div class="progress"><i data-progress="84%"></i></div></li>
+                  <li><span>Responsive Web Design</span><div class="progress"><i data-progress="93%"></i></div></li>
+                </ul>
+              </article>
+              <article class="glass skill-card reveal reveal-scale">
+                <h4>Backend Development</h4>
+                <ul>
+                  <li><span>Python</span><div class="progress"><i data-progress="96%"></i></div></li>
+                  <li><span>Flask</span><div class="progress"><i data-progress="88%"></i></div></li>
+                  <li><span>FastAPI</span><div class="progress"><i data-progress="87%"></i></div></li>
+                  <li><span>Java</span><div class="progress"><i data-progress="80%"></i></div></li>
+                  <li><span>REST APIs</span><div class="progress"><i data-progress="90%"></i></div></li>
+                </ul>
+              </article>
+              <article class="glass skill-card reveal reveal-scale">
+                <h4>Database</h4>
+                <ul>
+                  <li><span>MySQL</span><div class="progress"><i data-progress="89%"></i></div></li>
+                  <li><span>SQLite</span><div class="progress"><i data-progress="86%"></i></div></li>
+                </ul>
+              </article>
+              <article class="glass skill-card reveal reveal-scale">
+                <h4>Tools & Technologies</h4>
+                <ul>
+                  <li><span>Git & GitHub</span><div class="progress"><i data-progress="92%"></i></div></li>
+                  <li><span>VS Code</span><div class="progress"><i data-progress="93%"></i></div></li>
+                  <li><span>Postman</span><div class="progress"><i data-progress="86%"></i></div></li>
+                </ul>
+              </article>
+              <article class="glass skill-card reveal reveal-scale">
+                <h4>AI & Data Science</h4>
+                <ul>
+                  <li><span>OpenAI API</span><div class="progress"><i data-progress="89%"></i></div></li>
+                  <li><span>Prompt Engineering</span><div class="progress"><i data-progress="90%"></i></div></li>
+                  <li><span>Machine Learning Fundamentals</span><div class="progress"><i data-progress="84%"></i></div></li>
+                  <li><span>AI Chatbot Development</span><div class="progress"><i data-progress="91%"></i></div></li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="projects section" id="projects">
+          <div class="section-bg" aria-hidden="true">
+            <span class="blob blob-1"></span>
+            <span class="blob blob-2"></span>
+            <span class="blob blob-3"></span>
+            <div class="section-particles"></div>
+          </div>
+          <div class="container">
+            <div class="section-head reveal">
+              <p class="eyebrow">Projects</p>
+              <h3>Featured Work</h3>
+            </div>
+            <div class="projects-grid">
+              <article class="project-card glass reveal reveal-left">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80" alt="AI-Powered College Query Chatbot" />
+                <div class="project-content">
+                  <h4>AI-Powered College Query Chatbot</h4>
+                  <p>
+                    Developed an intelligent chatbot that assists students by
+                    answering college-related queries using AI and natural
+                    language processing.
+                  </p>
+                  <p class="tech">React.js • Flask • Python • OpenAI API • MySQL</p>
+                  <div class="project-links">
+                    <a href="https://github.com/naveenk96968" target="_blank" rel="noopener">GitHub</a>
+                    <a href="#" target="_blank" rel="noopener">Live Demo</a>
+                  </div>
+                </div>
+              </article>
+              <article class="project-card glass reveal reveal-right">
+                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1000&q=80" alt="Department File Management System" />
+                <div class="project-content">
+                  <h4>Department File Management System</h4>
+                  <p>
+                    Created a centralized platform for faculty members to upload
+                    study materials while allowing students to securely access and
+                    download resources.
+                  </p>
+                  <p class="tech">React.js • Flask • MySQL • JWT Authentication</p>
+                  <div class="project-links">
+                    <a href="https://github.com/naveenk96968" target="_blank" rel="noopener">GitHub</a>
+                    <a href="#" target="_blank" rel="noopener">Live Demo</a>
+                  </div>
+                </div>
+              </article>
+              <article class="project-card glass reveal reveal-left">
+                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1000&q=80" alt="Venture Connect" />
+                <div class="project-content">
+                  <h4>Venture Connect</h4>
+                  <p>
+                    Built a networking platform that connects student innovators
+                    and startup founders with mentors, investors, and technical
+                    collaborators to accelerate idea-to-product growth.
+                  </p>
+                  <p class="tech">React.js • Flask • Python • MySQL • REST APIs</p>
+                  <div class="project-links">
+                    <a href="https://github.com/naveenk96968" target="_blank" rel="noopener">GitHub</a>
+                    <a href="#" target="_blank" rel="noopener">Live Demo</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="education section" id="education">
+          <div class="section-bg" aria-hidden="true">
+            <span class="blob blob-1"></span>
+            <span class="blob blob-2"></span>
+            <span class="blob blob-3"></span>
+            <div class="section-particles"></div>
+          </div>
+          <div class="container">
+            <div class="section-head reveal">
+              <p class="eyebrow">Education</p>
+              <h3>Academic Journey</h3>
+            </div>
+            <div class="timeline">
+              <article class="timeline-item glass reveal reveal-left">
+                <h4>Bachelor of Technology in Information Technology</h4>
+                <p class="meta">Shree Venkateshwara Hi-Tech Engineering College</p>
+                <p class="meta">2023 - 2027</p>
+                <p>
+                  Relevant Coursework: Data Structures & Algorithms, Database
+                  Management Systems, Operating Systems, Computer Networks,
+                  Software Engineering, Artificial Intelligence.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="achievements section" id="achievements">
+          <div class="section-bg" aria-hidden="true">
+            <span class="blob blob-1"></span>
+            <span class="blob blob-2"></span>
+            <span class="blob blob-3"></span>
+            <div class="section-particles"></div>
+          </div>
+          <div class="container">
+            <div class="section-head reveal">
+              <p class="eyebrow">Achievements</p>
+              <h3>Milestones & Recognition</h3>
+            </div>
+            <div class="achievement-grid">
+              <article class="glass reveal reveal-scale"><i class="fas fa-code"></i><p>Developed multiple Full-Stack Web Applications.</p></article>
+              <article class="glass reveal reveal-scale"><i class="fas fa-robot"></i><p>Built AI-powered chatbot solutions.</p></article>
+              <article class="glass reveal reveal-scale"><i class="fas fa-plug"></i><p>Experienced in API integration and database management.</p></article>
+              <article class="glass reveal reveal-scale"><i class="fas fa-seedling"></i><p>Passionate contributor to personal and academic development projects.</p></article>
+            </div>
+          </div>
+        </section>
+
+        <section class="certifications section" id="certifications">
+          <div class="section-bg" aria-hidden="true">
+            <span class="blob blob-1"></span>
+            <span class="blob blob-2"></span>
+            <span class="blob blob-3"></span>
+            <div class="section-particles"></div>
+          </div>
+          <div class="container">
+            <div class="section-head reveal">
+              <p class="eyebrow">Certifications</p>
+              <h3>Verified Learning</h3>
+            </div>
+            <div class="cert-grid">
+              <article class="glass cert-card reveal reveal-scale">
+                <h4>Full Stack Web Development</h4>
+                <p>Learned Frontend and Backend development concepts.</p>
+                <p>Skills: HTML, CSS, JavaScript, React, Flask, MySQL.</p>
+              </article>
+              <article class="glass cert-card reveal reveal-scale">
+                <h4>Java Programming</h4>
+                <p>Object-Oriented Programming, Collections Framework, Exception Handling.</p>
+              </article>
+              <article class="glass cert-card reveal reveal-scale">
+                <h4>Python Development</h4>
+                <p>Python for Everybody, Python Programming Fundamentals, Advanced Python Development.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="contact section" id="contact">
+          <div class="section-bg" aria-hidden="true">
+            <span class="blob blob-1"></span>
+            <span class="blob blob-2"></span>
+            <span class="blob blob-3"></span>
+            <div class="section-particles"></div>
+          </div>
+          <div class="container">
+            <div class="section-head reveal">
+              <p class="eyebrow">Contact</p>
+              <h3>Let's Build Something Great</h3>
+            </div>
+            <div class="contact-grid">
+              <form
+                class="contact-form glass reveal reveal-left"
+                id="contactForm"
+                action="https://formsubmit.co/naveen1012ns@gmail.com"
+                method="POST"
+                novalidate
+              >
+                <input type="hidden" name="_subject" value="New message from portfolio contact form" />
+                <input type="hidden" name="_captcha" value="false" />
+                <input type="text" name="_honey" class="contact-honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+                <div class="form-group">
+                  <label for="contactName">Name</label>
+                  <input type="text" id="contactName" name="name" placeholder="Your name" required />
+                </div>
+                <div class="form-group">
+                  <label for="contactEmail">Email</label>
+                  <input type="email" id="contactEmail" name="email" placeholder="your@email.com" required />
+                </div>
+                <div class="form-group">
+                  <label for="contactSubject">Subject</label>
+                  <input type="text" id="contactSubject" name="subject" placeholder="What is this about?" required />
+                </div>
+                <div class="form-group">
+                  <label for="contactMessage">Message</label>
+                  <textarea id="contactMessage" rows="5" name="message" placeholder="Your message..." required></textarea>
+                </div>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                <button type="submit" class="btn btn-primary contact-submit" id="contactSubmit">Send Message</button>
+              </form>
+              <aside class="contact-info glass reveal reveal-right">
+                <p><i class="fas fa-envelope"></i> <a href="mailto:naveen1012ns@gmail.com">naveen1012ns@gmail.com</a></p>
+                <p><i class="fas fa-phone"></i> +91 63815 62902</p>
+                <p><i class="fas fa-location-dot"></i> India</p>
+                <p><i class="fab fa-github"></i> <a href="https://github.com/naveenk96968" target="_blank" rel="noopener">github.com/naveenk96968</a></p>
+                <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/naveenk2005" target="_blank" rel="noopener">linkedin.com/in/naveenk2005</a></p>
+              </aside>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer reveal">
+        <div class="container footer-grid">
+          <div>
+            <h4>Naveen Kumar</h4>
+            <p>Full Stack Developer | Python Developer | AI Enthusiast</p>
+          </div>
+          <ul class="quick-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <div class="footer-socials">
+            <a href="https://github.com/naveenk96968" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/naveenk2005" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:naveen1012ns@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <p class="copyright">© 2026 Naveen Kumar. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
